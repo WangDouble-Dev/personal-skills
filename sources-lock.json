@@ -1,0 +1,251 @@
+{
+  "snapshot_date": "2026-12-09",
+  "source_kind": "local-installed-skills",
+  "source_root": "~/.codex/skills",
+  "skills": {
+    "dsh-plugin-development": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "cf36e4313ef1eebf683b00bca4d57522e96d114e66d6499db68b3abe282dfd37",
+          "bytes": 3581
+        },
+        "references/field-notes.md": {
+          "sha256": "576470fd80550d6170d4a6743e126c4309dbe4b3b75d428edde5251a712ca512",
+          "bytes": 6440
+        }
+      }
+    },
+    "frontend-design": {
+      "files": {
+        "LICENSE.txt": {
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+          "bytes": 10174
+        },
+        "SKILL.md": {
+          "sha256": "1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd",
+          "bytes": 8260
+        }
+      }
+    },
+    "information-hierarchy": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "906aa9b621bd63cceb5f36a5ca849d1c597af41a7100342795bbcc59226b5be6",
+          "bytes": 3563
+        }
+      }
+    },
+    "intent-modeling": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "7dfcb6f076c0a932fa56c8f494a92401644893daf12634d597c471642a5eac51",
+          "bytes": 800
+        }
+      }
+    },
+    "llm-writing": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "7a6726541612aaec265f2c3e5ef4692181620148db6d0a005b21cd3a19291fda",
+          "bytes": 2535
+        }
+      }
+    },
+    "md-validation": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "d48bdc8c25c1d9331017eff32a8c80c530bf9d7b30832727e1eb31190e877ff8",
+          "bytes": 911
+        },
+        "resources/mermaid-authoring.md": {
+          "sha256": "a6ae35a3e5e91bb518e677ca6f033388ef23774e52bdf20873f33d0fc6357ac8",
+          "bytes": 3118
+        }
+      }
+    },
+    "museon-cli": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "81faeb8b7b81c0842d47bcca1adcde53b43f98a82e6acd3e511f4143154584cc",
+          "bytes": 7228
+        },
+        "agents/openai.yaml": {
+          "sha256": "7f6f633e47060286a6733f7c22b1d85c3cd41254f6364afb38eb0d37e674f944",
+          "bytes": 264
+        },
+        "references/automation-review-and-artifacts.md": {
+          "sha256": "e905d006cbb092027f0dee20991216576c182dfe95b2ae2e48b6a6c27c29cff0",
+          "bytes": 3300
+        },
+        "references/content-and-visuals.md": {
+          "sha256": "e0971e229928dca7e215f15293bf76b1d4f87823c164f28e6b0704fbebfe7989",
+          "bytes": 2793
+        },
+        "references/publishing-and-accounts.md": {
+          "sha256": "51c48e1627a3dc8e0fc7fae502ea87e5d08bb64586807c08a6a153c0d5c42c3a",
+          "bytes": 9512
+        },
+        "references/research-and-analysis.md": {
+          "sha256": "4b758e8bc7a76b95397eebbc4fd4633acaaeac1722822f0ac1dc54b191f3d1e3",
+          "bytes": 2641
+        },
+        "references/safety-and-auth.md": {
+          "sha256": "ee56d0e081f842e221221b87db86169483fb63aa3272deebb8144314e6e4b32b",
+          "bytes": 3011
+        }
+      }
+    },
+    "precision-image-editing": {
+      "files": {
+        "SKILL.md": {
+          "sha256": "c84fc94e89b7136daa233a0084adb30c334a6689bf50c1ed6224e0b7eeb1c5ba",
+          "bytes": 4805
+        },
+        "agents/openai.yaml": {
+          "sha256": "bae29fd7f9afb7cc8dd7028300fe8e03adf99f094823d6ae29cd9bb7342f9e7c",
+          "bytes": 371
+        },
+        "examples/connection/allowed.png": {
+          "sha256": "dfaeeb8e4ad72b17e412a78ac3619d63389a64497e83c3602b355e33d0857104",
+          "bytes": 371
+        },
+        "examples/connection/recipe.json": {
+          "sha256": "e69f99388c59142614e07c3d6afd16750d55c5b9c0972a45caaf009f8ab36679",
+          "bytes": 3228
+        },
+        "examples/connection/source.png": {
+          "sha256": "ddba8bff65f901508eb2c60be822562eea0b4f8601530c688a6328683f106897",
+          "bytes": 95051
+        },
+        "references/recipe.md": {
+          "sha256": "df0adacc908c65fddb14368aa2cfbe2be03ae6a9c5b15cf83a279ad3b9a282e0",
+          "bytes": 6381
+        },
+        "references/sources.md": {
+          "sha256": "b34e4da6909021cadf3d32a836223a36ad6dcb408c4aee1662218791aa00e8c8",
+          "bytes": 3243
+        },
+        "references/validation.md": {
+          "sha256": "e52899056cee323ceb8abedea322ef782acfe58172a6476206306377cabbd134",
+          "bytes": 4160
+        },
+        "references/workflow.md": {
+          "sha256": "4bbd4120a687c323299c6ad7253f0eacf9fd21de37063bd0f6fe93d1e4a3b6df",
+          "bytes": 6364
+        },
+        "requirements-dev.txt": {
+          "sha256": "e95e15d9b3eb5deb888758b595b668ec4a677e0b6d34d94488dd3ada9dffaab4",
+          "bytes": 48
+        },
+        "requirements.txt": {
+          "sha256": "e6b42c263a6e3af700f3daad33f55935c189834ebfbd7186253901bc891f7889",
+          "bytes": 63
+        },
+        "scripts/edit.py": {
+          "sha256": "2c639d7857243ac29e6ea525adf7e1267926264cfc50da54125865d7e78a3fe3",
+          "bytes": 2604
+        },
+        "scripts/make_example.py": {
+          "sha256": "753d9c35a436f6dce3f3887378450fb311dbea40437a7ea8e4e0cb51619387e2",
+          "bytes": 3633
+        },
+        "scripts/precision/__init__.py": {
+          "sha256": "8050b185edc7a29c95ab5ff5c40aba4d41a1beb697a655724f2a66826cd608f6",
+          "bytes": 55
+        },
+        "scripts/precision/io.py": {
+          "sha256": "f4f02ba28299a74a1e9d11f446538929ab04c882b382a3f42806d236f2824153",
+          "bytes": 2104
+        },
+        "scripts/precision/masks.py": {
+          "sha256": "7779e8e85ff423b801edadaf488a52c7b35eea7f46e51215f810f954f12d90aa",
+          "bytes": 3829
+        },
+        "scripts/precision/ops.py": {
+          "sha256": "2f9a3796d85dd960cb24fc28448463ba723fcc99a4966557482ea2f852652353",
+          "bytes": 7302
+        },
+        "scripts/precision/pipeline.py": {
+          "sha256": "d2f898da68fb17a86fe3a47281b9e14de3b5ee500d5ed46a7a2e6e736b67d254",
+          "bytes": 6372
+        },
+        "scripts/precision/verify.py": {
+          "sha256": "8271c413ad9f895bdda82d205f9e4c2100f8f152f9356453e799eb96d1f0359f",
+          "bytes": 5953
+        },
+        "tests/conftest.py": {
+          "sha256": "96591da55f5c472041fc79a29d5a87df7573be221fcb9cd1e3750f29714ff6b2",
+          "bytes": 108
+        },
+        "tests/test_editing.py": {
+          "sha256": "e2c835fabba84280af83ecc281b55725c9261c44f3515ac705a13252ac0d786c",
+          "bytes": 11110
+        }
+      }
+    },
+    "tech-doc-style-chinese": {
+      "files": {
+        ".github/workflows/skill-lint.yml": {
+          "sha256": "6d5675891a2b47c3f0f45859ee636aebc461a0e79c0216d67b424f9a52092c53",
+          "bytes": 506
+        },
+        "LICENSE": {
+          "sha256": "fda04396a285dacbc12b03fa41c9a3a1c791944cb3ba6147b6a7a00bccf4b20f",
+          "bytes": 1062
+        },
+        "NoCode-Skill.md": {
+          "sha256": "ee56ca6ad16d77c72bd8cdefa6e751bf1b090b67865bb9209a8b90181bb1c419",
+          "bytes": 3038
+        },
+        "README.md": {
+          "sha256": "725ae8cc8c34cd868ac4df188fb33bab32d45b2a05eb6bd5c74027ede49f4dc5",
+          "bytes": 10075
+        },
+        "SKILL.md": {
+          "sha256": "63449e740544d0b8b03f38f3e0adeec544baf63bfdca27af51996a8b2f43e0af",
+          "bytes": 8120
+        },
+        "agents/openai.yaml": {
+          "sha256": "77ba19eacbd6520bf1f7ddd0c22087bbfa08ee7670feb560de0d772281c2be67",
+          "bytes": 282
+        },
+        "references/api-status-copy.md": {
+          "sha256": "2d8a429db092dc9679fce6b2b44e14b11ab1c861764c91a4eaee203fcebbe0cc",
+          "bytes": 2274
+        },
+        "references/controlled-technical-chinese.md": {
+          "sha256": "24306b6cb882916f2fdff543ef459f65111310d32a2ceca4b38e12487ed03449",
+          "bytes": 7930
+        },
+        "references/project-overrides-example.md": {
+          "sha256": "f3c28871305dcbdca0f450cf276831cc74d8cd192a9cf63df2fbff43b10d02b1",
+          "bytes": 1140
+        },
+        "references/terminology-and-typography.md": {
+          "sha256": "b489aaf362c8a80a18c74d8c878d23ea15a6b9064609691e69f2661ef818dd91",
+          "bytes": 10845
+        },
+        "scripts/lint_copy_rules.py": {
+          "sha256": "1171782dcaba2d0e153613afe47dd720aab18704aaa9cdcb4fdc73f765e793c2",
+          "bytes": 16898
+        },
+        "scripts/unwrap_md_paragraphs.py": {
+          "sha256": "6afb09d660aa7cb9042abb8c82123de5df9545aefd1a445fe6b54238d1ec8636",
+          "bytes": 23759
+        },
+        "tests/test_lint_copy_rules.py": {
+          "sha256": "8711a87cec6f28f579143ad9cc0e2e277f80c1e7e244ac39154639e721803ef9",
+          "bytes": 9436
+        },
+        "tests/test_skill_structure.py": {
+          "sha256": "9db26b54581715e4dcfa680a7e3fd5afd12eb236ca4e861f57da4dd82b793c39",
+          "bytes": 2010
+        },
+        "tests/test_unwrap_md_paragraphs.py": {
+          "sha256": "5fd9c5cadcebbcc9b60064a6a413cb2aecdaca1da6229ca30cf953253762dcc2",
+          "bytes": 16818
+        }
+      }
+    }
+  }
+}

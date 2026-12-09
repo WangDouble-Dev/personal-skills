@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "source": "source.png",
+  "intent": "Move the floating bar to connect the inner faces of both supports.",
+  "localization": {
+    "method": "known synthetic coordinates",
+    "coordinate_space": "oriented original pixels"
+  },
+  "allowed": {
+    "mask": "allowed.png"
+  },
+  "protected": [
+    {
+      "rect": [
+        80,
+        110,
+        140,
+        241
+      ]
+    },
+    {
+      "rect": [
+        340,
+        110,
+        400,
+        241
+      ]
+    }
+  ],
+  "structure": {
+    "connection_change": true,
+    "objects": [
+      "left support",
+      "bar",
+      "right support"
+    ],
+    "depth_order": [
+      "wall",
+      "bar shadow",
+      "bar",
+      "support front faces"
+    ],
+    "contact_surfaces": "Bar ends meet x=140 and x=340 at y=158..177; supports occlude hidden ends.",
+    "occlusion": "Keep both support faces and bolts intact; bar visible only between faces.",
+    "perspective": "Front-facing parallel supports; horizontal bar; affine scale in x.",
+    "anchors": [
+      [
+        140,
+        158
+      ],
+      [
+        340,
+        158
+      ]
+    ],
+    "acceptance": "No gap at either end, old bar removed, bolts and support faces unchanged."
+  },
+  "operations": [
+    {
+      "type": "patch",
+      "source": "base",
+      "crop": [
+        158,
+        45,
+        322,
+        69
+      ],
+      "mode": "affine",
+      "src_points": [
+        [
+          0,
+          0
+        ],
+        [
+          163,
+          0
+        ],
+        [
+          0,
+          23
+        ]
+      ],
+      "dst_points": [
+        [
+          158,
+          73
+        ],
+        [
+          321,
+          73
+        ],
+        [
+          158,
+          96
+        ]
+      ],
+      "mask": {
+        "rect": [
+          158,
+          73,
+          322,
+          97
+        ]
+      },
+      "note": "Same-wall texture replaces the smooth patch left by the first Telea attempt."
+    },
+    {
+      "type": "shadow",
+      "mask": {
+        "rect": [
+          140,
+          158,
+          340,
+          178
+        ]
+      },
+      "offset": [
+        0,
+        4
+      ],
+      "sigma": 2,
+      "opacity": 0.3
+    },
+    {
+      "type": "patch",
+      "source": "base",
+      "crop": [
+        160,
+        75,
+        320,
+        95
+      ],
+      "mode": "affine",
+      "src_points": [
+        [
+          0,
+          0
+        ],
+        [
+          159,
+          0
+        ],
+        [
+          0,
+          19
+        ]
+      ],
+      "dst_points": [
+        [
+          140,
+          158
+        ],
+        [
+          339,
+          158
+        ],
+        [
+          140,
+          177
+        ]
+      ],
+      "mask": {
+        "rect": [
+          140,
+          158,
+          340,
+          178
+        ]
+      }
+    }
+  ],
+  "rois": [
+    {
+      "name": "left contact",
+      "box": [
+        125,
+        148,
+        175,
+        189
+      ],
+      "scale": 4
+    },
+    {
+      "name": "right contact",
+      "box": [
+        305,
+        148,
+        355,
+        189
+      ],
+      "scale": 4
+    },
+    {
+      "name": "old position repair",
+      "box": [
+        150,
+        65,
+        330,
+        105
+      ],
+      "scale": 3
+    }
+  ]
+}

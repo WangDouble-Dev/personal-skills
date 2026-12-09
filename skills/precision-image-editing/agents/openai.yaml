@@ -1,0 +1,4 @@
+interface:
+  display_name: "精确局部图像编辑"
+  short_description: "用确定性局部处理修改工程、机械、产品与建筑照片，并验证原图保留区域"
+  default_prompt: "使用 $precision-image-editing 精确修改这张照片，保留无关区域，检查结构和像素差异，并交付透明修改层、对比图及关键部位放大图。"
